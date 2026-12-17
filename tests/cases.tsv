@@ -1,0 +1,18 @@
+id	input	purpose
+T01_keywords_identifiers	tests/T01_keywords_identifiers.qc	keywords, keyword prefixes, case sensitivity, underscores
+T02_symbols	tests/T02_symbols.qc	every operator and delimiter
+T03_adjacent_division	tests/T03_adjacent_division.qc	adjacent one- and two-character operators; division versus comment openers
+T04_valid_integers	tests/T04_valid_integers.qc	decimal and hex integers (0x and 0X, mixed-case digits), leading zeros, signs as separate tokens
+T05_malformed_integers	tests/T05_malformed_integers.qc	malformed decimal and hex integers: one error per candidate, then recovery
+T06_comments_positions	tests/T06_comments_positions.qc	line and block comments (empty, with stars, over two lines); tab and LF positions
+T07_crlf_positions	tests/T07_crlf_positions.qc	CRLF line endings, a blank CRLF line and a line comment just before a CRLF
+T08_strings	tests/T08_strings.qc	terminated strings: normal and empty text, backslashes, comment openers inside text, quotes inside comments
+T09_string_lf	tests/T09_string_lf.qc	unterminated string before LF: error at the opener, no STRING_END, recovery on the next line
+T10_string_crlf	tests/T10_string_crlf.qc	unterminated string before CRLF
+T11_string_cr	tests/T11_string_cr.qc	unterminated string before a lone CR
+T12_string_eof	tests/T12_string_eof.qc	unterminated string at the end of the file, with no final newline
+T13_empty	tests/T13_empty.qc	empty input
+T14_comment_only	tests/T14_comment_only.qc	only comments, ending in a line comment with no final newline
+T15_block_eof	tests/T15_block_eof.qc	unclosed block comment: one error at its opener, scanning stops there
+T16_unknown_chars	tests/T16_unknown_chars.qc	unknown characters (@, #, $ and a lone !); scanning continues after each
+T17_combined	tests/T17_combined.qc	a program with if/else, for and while, comparisons, arithmetic, hex and quoted text

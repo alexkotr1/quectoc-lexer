@@ -1,0 +1,5 @@
+1:1  IDENTIFIER  x
+1:3  ASSIGN  =
+1:5  INT_LITERAL  1
+1:6  SEMICOLON  ;
+SCAN_ERROR tokens=4 errors=1

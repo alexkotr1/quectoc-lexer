@@ -1,0 +1,10 @@
+1:1  KW_LET  let
+1:5  IDENTIFIER  s
+1:7  ASSIGN  =
+1:9  INT_LITERAL  1
+1:10  SEMICOLON  ;
+2:1  KW_PRINT  print
+2:6  LPAREN  (
+2:7  STRING_BEGIN  "
+2:8  STRING_TEXT  abc
+SCAN_ERROR tokens=9 errors=1

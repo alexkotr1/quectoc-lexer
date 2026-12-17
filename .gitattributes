@@ -1,0 +1,11 @@
+# Test inputs, expected results and the scanner's observed outputs must keep their exact bytes:
+# some inputs deliberately contain CR, CRLF or no final newline, and the runner compares the
+# outputs byte for byte, so Git must never convert them.
+*.qc              -text
+tests/expected/** -text
+tests/observed/** -text
+
+# The scanner, the scripts and the test list always use LF, even when checked out on Windows.
+*.l               text eol=lf
+*.sh              text eol=lf
+tests/cases.tsv   text eol=lf

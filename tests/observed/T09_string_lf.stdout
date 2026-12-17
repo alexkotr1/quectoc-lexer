@@ -1,0 +1,9 @@
+1:1  KW_PRINT  print
+1:6  LPAREN  (
+1:7  STRING_BEGIN  "
+1:8  STRING_TEXT  abc
+2:1  IDENTIFIER  x
+2:3  ASSIGN  =
+2:5  INT_LITERAL  1
+2:6  SEMICOLON  ;
+SCAN_ERROR tokens=8 errors=1
